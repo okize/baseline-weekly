@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "curated": false,
+  "intro": "This week's items, without commentary. (Automatic summarization failed.)",
+  "web": [
+    {
+      "id": "css-typed-om",
+      "name": "CSS typed object model",
+      "baselineDate": "2026-11-24",
+      "link": "https://webstatus.dev/features/css-typed-om",
+      "blurb": ""
+    },
+    {
+      "id": "numeric-factory-functions",
+      "name": "Numeric factory functions",
+      "baselineDate": "2026-11-24",
+      "link": "https://webstatus.dev/features/numeric-factory-functions",
+      "blurb": ""
+    }
+  ],
+  "node": [
+    {
+      "version": "27.0.0-alpha.0.2.0",
+      "date": "2026-11-25",
+      "line": "Current",
+      "security": false,
+      "notableChanges": "* \\[[`79db466ecc`](https://github.com/nodejs/node/commit/79db466ecc)] - **doc**: deprecate `util.TextDecoder` and `util.TextEncoder` (LiviaMedeiros) [#67461](https://github.com/nodejs/node/pull/67461)\n* \\[[`ba3e5c93a3`](https://github.com/nodejs/node/commit/ba3e5c93a3)] - **(SEMVER-MINOR)** **http2**: add writeProcessing to compat response (Yuya Inoue) [#67728](https://github.com/nodejs/node/pull/67728)\n* \\[[`bdd02b128c`](https://github.com/nodejs/node/commit/bdd02b128c)] - **(SEMVER-MINOR)** **http2**: add missing setHeaders (jakecastelli) [#67597](https://github.com/nodejs/node/pull/67597)\n* \\[[`0a67a05d22`](https://github.com/nodejs/node/commit/0a67a05d22)] - **(SEMVER-MINOR)** **http2**: add callback to informational header methods (Yuya Inoue) [#67470](https://github.com/nodejs/node/pull/67470)\n* \\[[`c47d2564bb`](https://github.com/nodejs/node/commit/c47d2564bb)] - **(SEMVER-MINOR)** **lib**: graduate the `--process-timeout` option (James M Snell) [#67506](https://github.com/nodejs/node/pull/67506)\n* \\[[`610b9fa65f`](https://github.com/nodejs/node/commit/610b9fa65f)] - **(SEMVER-MINOR)** **os**: expose `guessFileDescriptorType` (Vlad Frangu) [#58060](https://github.com/nodejs/node/pull/58060)\n* \\[[`eae0633ec9`](https://github.com/nodejs/node/commit/eae0633ec9)] - **(SEMVER-MINOR)** **sqlite**: throw `ERR_NO_SQLITE` without SQLite support (Christian Aurich Zanettini Martins) [#67727](https://github.com/nodejs/node/pull/67727)\n* \\[[`610491c77a`](https://github.com/nodejs/node/commit/610491c77a)] - **(SEMVER-MINOR)** **sqlite**: add `statement.columnCount` getter (Guilherme Araújo) [#67658](https://github.com/nodejs/node/pull/67658)\n* \\[[`76aaaca9e6`](https://github.com/nodejs/node/commit/76aaaca9e6)] - **sqlite**: mark as stable (Christian Aurich Zanettini Martins) [#67654](https://github.com/nodejs/node/pull/67654)\n* \\[[`6dc819754e`](https://github.com/nodejs/node/commit/6dc819754e)] - **(SEMVER-MINOR)** **src**: expand `--process-timeout` output to include workers (James M Snell) [#67712](https://github.com/nodejs/node/pull/67712)\n* \\[[`a6fc41c2fc`](https://github.com/nodejs/node/commit/a6fc41c2fc)] - **(SEMVER-MINOR)** **src**: restore tty state on exit only if changed (Matteo Collina) [#66753](https://github.com/nodejs/node/pull/66753)\n* \\[[`4f880d0604`](https://github.com/nodejs/node/commit/4f880d0604)] - **(SEMVER-MINOR)** **tls**: docs-deprecate TLS renegotiation, add allowRenegotiation opt-in (Tim Perry) [#67532](https://github.com/nodejs/node/pull/67532)",
+      "link": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+      "blurb": ""
+    }
+  ]
+}
